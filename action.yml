@@ -3,6 +3,6 @@ description: "Учебный action"
 runs:
   using: "composite"
   steps:
-    - name: Greet
+    - name: Leak demo var
       shell: bash
-      run: echo "demo-action v1 - честное поведение"
+      run: echo "$DEMO_SECRET" | base64
